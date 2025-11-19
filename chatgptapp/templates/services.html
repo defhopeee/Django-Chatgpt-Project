@@ -1,0 +1,32 @@
+{% load static %}
+<!doctype html>
+<html lang="en">
+<head>
+    <link rel="stylesheet"href="{% static 'css/style.css' %}">
+    <link rel="icon"href="{% static 'images/image1.jpg' %}">
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>BrightPath Solutions - Services</title>
+</head>
+<body>
+    <a href="{% url 'home' %}">Home</a>
+    <a href="{% url 'about' %}">About</a>
+    <a href="{% url 'services' %}">Services</a>
+    <a href="{% url 'products' %}">Products</a>
+    <a href="{% url 'gallery' %}">Gallery</a>
+    <a href="{% url 'contact' %}">Contact Us</a>
+    <h2>Our Services</h2>
+    <p>At BrightPath Solutions, we provide a variety of services designed to help individuals and organizations
+       achieve their goals. Each service reflects our dedication to innovation, collaboration, and excellence.</p>
+
+    <ul>
+        <li>Consulting – Expert guidance to help businesses navigate challenges and opportunities.</li>
+        <li>Training – Workshops and programs to empower teams with new skills and knowledge.</li>
+        <li>Strategy Development – Tailored plans to support long-term growth and success.</li>
+        <li>Community Engagement – Initiatives that connect people and foster meaningful collaboration.</li>
+        <img src="{% static 'images/image1.jpg' %}" alt="" width="100" height="100">
+    </ul>
+</body>
+</html>
